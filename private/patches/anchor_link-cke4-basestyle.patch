@@ -1,0 +1,30 @@
+diff -ru a/js/link/plugin.js b/js/link/plugin.js
+--- a/js/link/plugin.js
++++ b/js/link/plugin.js
+@@ -13,6 +13,11 @@
+         icons: 'link', // %REMOVE_LINE_CORE%
+         hidpi: true, // %REMOVE_LINE_CORE%
+         onLoad: function () {
++            // Add the CSS styles for anchor placeholders. (Missing from the
++            // copy bundled in anchor_link 3.x, so CKEditor 4 threw
++            // "baseStyle is not defined" and failed to load.)
++            var iconPath = CKEDITOR.getUrl( this.path + '../anchor/images' + ( CKEDITOR.env.hidpi ? '/hidpi' : '' ) + '/anchor.png' ),
++                baseStyle = 'background:url(' + iconPath + ') no-repeat %1 center;border:1px dotted #00f;background-size:16px;';
+ 
+             var template = '.%2 a.cke_anchor,' +
+                 '.%2 a.cke_anchor_empty' +
+diff -ru a/js/unlink/plugin.js b/js/unlink/plugin.js
+--- a/js/unlink/plugin.js
++++ b/js/unlink/plugin.js
+@@ -13,6 +13,11 @@
+         icons: 'unlink', // %REMOVE_LINE_CORE%
+         hidpi: true, // %REMOVE_LINE_CORE%
+         onLoad: function () {
++            // Add the CSS styles for anchor placeholders. (Missing from the
++            // copy bundled in anchor_link 3.x, so CKEditor 4 threw
++            // "baseStyle is not defined" and failed to load.)
++            var iconPath = CKEDITOR.getUrl( this.path + '../anchor/images' + ( CKEDITOR.env.hidpi ? '/hidpi' : '' ) + '/anchor.png' ),
++                baseStyle = 'background:url(' + iconPath + ') no-repeat %1 center;border:1px dotted #00f;background-size:16px;';
+ 
+             var template = '.%2 a.cke_anchor,' +
+                 '.%2 a.cke_anchor_empty' +
