@@ -84,6 +84,7 @@
         "drupal/ckeditor_bs_grid": "2.0.12",
         "drupal/ckeditor_div_manager": "^2.1",
         "drupal/ckeditor_iframe": "^2.1",
+        "drupal/ckeditor_link_styles": "^1.1",
         "drupal/classy": "^1.0",
         "drupal/color_field": "^3.0",
         "drupal/conditional_fields": "^4.0@alpha",
