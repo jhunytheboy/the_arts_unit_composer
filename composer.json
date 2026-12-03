@@ -144,7 +144,7 @@
         "drupal/ludwig": "^2.0",
         "drupal/mailchimp": "^2.0",
         "drupal/mailsystem": "^4.4",
-        "drupal/media_directories": "^2.2@alpha",
+        "drupal/media_directories": "^3.0",
         "drupal/media_entity_file_replace": "^1.0",
         "drupal/media_export_files": "^1.0",
         "drupal/menu_item_role_access": "^2.0",
