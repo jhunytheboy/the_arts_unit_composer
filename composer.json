@@ -64,7 +64,7 @@
         "drupal/ai": "^1.0@beta",
         "drupal/ai_image_alt_text": "1.0.x-dev@dev",
         "drupal/ai_provider_openai": "^1.0@beta",
-        "drupal/anchor_link": "^2.7",
+        "drupal/anchor_link": "^3.0.8",
         "drupal/auto_entitylabel": "^3.4",
         "drupal/autoban": "^1.10",
         "drupal/backup_migrate": "*",
@@ -84,6 +84,7 @@
         "drupal/ckeditor_bs_grid": "2.0.12",
         "drupal/ckeditor_div_manager": "^2.1",
         "drupal/ckeditor_iframe": "^2.1",
+        "drupal/ckeditor_link_styles": "^1.1",
         "drupal/classy": "^1.0",
         "drupal/color_field": "^3.0",
         "drupal/conditional_fields": "^4.0@alpha",
@@ -309,6 +310,9 @@
         },
         "installer-types" : ["bower-asset", "npm-asset"],
         "patches" : {
+            "drupal/anchor_link" : {
+                "anchor_link 3.x bundles a CKEditor 4 link/unlink plugin that uses an undefined baseStyle variable, so every CKEditor 4 editor fails to load (\"baseStyle is not defined\")": "private/patches/anchor_link-cke4-basestyle.patch"
+            },
             "drupal/address" : {
                 "AddressFieldBuilder::build() lacks the array return type that diff 2.x's CoreFieldBuilder::build() declares, causing a fatal error when comparing revisions with an address field (fixed upstream in address 2.0.x)": "private/patches/address-diff-build-return-type.patch"
             },
