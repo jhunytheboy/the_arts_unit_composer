@@ -137,7 +137,7 @@
         "drupal/linkit": "^7.0",
         "drupal/linkit_media_library": "^2.0",
         "drupal/login_destination": "^2.0@beta",
-        "drupal/mailchimp": "^3.2@RC",
+        "drupal/mailchimp": "^3.1",
         "drupal/mailsystem": "^4.4",
         "drupal/media_directories": "^3.0",
         "drupal/media_entity_file_replace": "^1.0",
