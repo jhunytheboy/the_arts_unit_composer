@@ -28,3 +28,24 @@ diff -ru a/js/unlink/plugin.js b/js/unlink/plugin.js
  
              var template = '.%2 a.cke_anchor,' +
                  '.%2 a.cke_anchor_empty' +
+diff -ru a/src/Plugin/CKEditorPlugin/Anchor.php b/src/Plugin/CKEditorPlugin/Anchor.php
+--- a/src/Plugin/CKEditorPlugin/Anchor.php
++++ b/src/Plugin/CKEditorPlugin/Anchor.php
+@@ -26,6 +26,17 @@
+   /**
+    * {@inheritdoc}
+    */
++  public function getDependencies(Editor $editor) {
++    // The anchor plugin calls editor.createFakeParserElement() for empty
++    // named anchors (<a name="x"></a>), which comes from the fakeobjects
++    // plugin. Without this, CKEditor 4 fails to load such content and the
++    // field shows up empty.
++    return ['fakeobjects'];
++  }
++
++  /**
++   * {@inheritdoc}
++   */
+   public function getLibraries(Editor $editor) {
+     return [];
+   }
