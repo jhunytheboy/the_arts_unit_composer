@@ -77,7 +77,7 @@
         "drupal/cache_control_override": "^2.0",
         "drupal/captcha": "^2.0",
         "drupal/ckeditor_accordion": "^2.0",
-        "drupal/ckeditor_bs_grid": "2.0.12",
+        "drupal/ckeditor_bs_grid": "^2.1",
         "drupal/ckeditor_link_styles": "^1.1",
         "drupal/color_field": "^3.0",
         "drupal/conditional_fields": "^4.0@alpha",
